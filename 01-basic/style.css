@@ -1,0 +1,20 @@
+/* 태그 선택자 */
+body {
+    background-color: gray;
+}
+h1 {
+    color: blue;
+}
+p {
+    color: white;
+}
+
+/* 클래스 선택자 */
+.box {
+    background-color: orange;
+}
+
+/* ID 선택자 */
+#description {
+    color: yellow;
+}
