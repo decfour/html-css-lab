@@ -1,0 +1,26 @@
+body {
+    background-color: gray;
+    margin: 0;                      /* 브라우저 기본 외부 여백 제거 */
+}
+
+/* 헤더 영역 */
+.header {
+    background-color: white;
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between; /* 로고와 메뉴를 양쪽 끝에 배치 */
+    align-items: center;            /* 로고와 메뉴를 세로 중앙 정렬 */
+}
+
+/* 로고 영역 */
+.logo {
+    font-size: 24px;                /* 글자 크기 */
+    font-weight: bold;              /* 글자 굵기 */
+}
+
+/* 메뉴 영역 */
+.menu {
+    display: flex;
+    gap: 30px;                      /* 메뉴 항목 사이의 간격 */
+}
